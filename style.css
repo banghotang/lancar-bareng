@@ -1,0 +1,24 @@
+:root{--ungu:#6c4bd8;--kuning:#ffd23f;--hijau:#1f9d62;--merah:#d9485f;--teks:#2b2350}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:linear-gradient(#bfe8ff,#fff4cf);color:var(--teks);font-family:"Comic Sans MS","Baloo 2",system-ui,sans-serif}
+main{max-width:520px;margin:auto;padding:16px}
+h1,h2{text-align:center;margin:8px 0}
+.kartu{background:#fff;border-radius:24px;padding:18px;margin:12px 0;box-shadow:0 6px 0 #0000001a}
+.maskot{font-size:72px;text-align:center;animation:lompat 1.6s infinite}
+.gambar{font-size:48px;text-align:center;line-height:1.3;word-break:break-word}
+@keyframes lompat{50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.maskot{animation:none}}
+button,input{font:inherit;font-size:20px;border-radius:18px;width:100%;padding:14px;margin:6px 0}
+input{border:3px solid var(--ungu)}
+button{border:0;background:var(--ungu);color:#fff;cursor:pointer;box-shadow:0 5px 0 #00000033}
+button:active{transform:translateY(3px);box-shadow:none}
+button:disabled{opacity:.45}
+.kuning{background:var(--kuning);color:var(--teks)}
+.polos{background:#eee9ff;color:var(--teks)}
+.pilihan{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bar{height:16px;background:#fff;border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--hijau)}
+.pesan{text-align:center;min-height:28px;font-size:20px}
+.benar{color:var(--hijau)}.salah{color:var(--merah)}
+.susun{min-height:56px;text-align:center;font-size:28px;border-bottom:3px dashed var(--ungu)}
+.baris{display:flex;justify-content:space-between;gap:8px}
